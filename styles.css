@@ -1,0 +1,198 @@
+/* base */
+
+/* FORCE TEXT COLOR (override inline styles) */
+html.dark-mode * {
+  color: #e6e6e6 !important;
+}
+
+html.dark-mode,
+html.dark-mode body {
+  background-color: #121212 !important;
+}
+
+html.dark-mode body {
+  color: #ffffff !important;
+}
+
+/* links */
+html.dark-mode a {
+  color: #8ab4f8 !important;
+}
+
+
+/* forms */
+html.dark-mode input,
+html.dark-mode textarea,
+html.dark-mode select,
+html.dark-mode button {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  border: 1px solid #333 !important;
+}
+
+/* Muted / secondary text */
+html.dark-mode small,
+html.dark-mode .info,
+html.dark-mode .notice,
+html.dark-mode .time-limit,
+html.dark-mode .memory-limit {
+  color: #b0b0b0 !important;
+}
+
+
+/* tables */
+html.dark-mode table,
+html.dark-mode th,
+html.dark-mode td {
+  background-color: #1a1a1a !important;
+  border-color: #333 !important;
+}
+
+/* code */
+html.dark-mode pre,
+html.dark-mode code {
+  background-color: #1b1b1b !important;
+  color: #f1f1f1 !important;
+  border: 1px solid #333 !important;
+}
+
+/* Codeforces editor fix */
+html.dark-mode pre,
+html.dark-mode .source-editor,
+html.dark-mode .ace_editor,
+html.dark-mode .CodeMirror {
+  background-color: #1b1b1b !important;
+  color: #f1f1f1 !important;
+}
+
+/* Force editor tokens visible */
+html.dark-mode .ace_editor span,
+html.dark-mode .CodeMirror span {
+  color: #f1f1f1 !important;
+}
+
+
+/* muted text */
+html.dark-mode small,
+html.dark-mode .muted,
+html.dark-mode .secondary {
+  color: #bbbbbb !important;
+}
+
+/* codeforces accn */
+html.dark-mode a[href^="/profile/"] span,
+html.dark-mode .rated-user,
+html.dark-mode .user-rated,
+html.dark-mode .user-gray,
+html.dark-mode .user-green,
+html.dark-mode .user-cyan,
+html.dark-mode .user-blue,
+html.dark-mode .user-violet,
+html.dark-mode .user-orange,
+html.dark-mode .user-red {
+  color: unset !important;
+}
+
+/* codeforces accn */
+html.dark-mode .user-gray   { color: #808080 !important; }
+html.dark-mode .user-green  { color: #008000 !important; }
+html.dark-mode .user-cyan   { color: #03a89e !important; }
+html.dark-mode .user-blue   { color: #0000ff !important; }
+html.dark-mode .user-violet { color: #a0a !important; }
+html.dark-mode .user-orange { color: #ff8c00 !important; }
+html.dark-mode .user-red    { color: #ff0000 !important; }
+
+
+
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode h4 {
+  color: #ffffff !important;
+}
+
+
+html.dark-mode .roundbox,
+html.dark-mode .datatable,
+html.dark-mode .problem-statement,
+html.dark-mode .menu-box,
+html.dark-mode .status-frame-datatable,
+html.dark-mode .sidebar,
+html.dark-mode .contest-status {
+  background-color: #181818 !important;
+  color: #e6e6e6 !important;
+}
+
+/* Sample input/output */
+/* Input / Output blocks */
+html.dark-mode pre,
+html.dark-mode .input,
+html.dark-mode .output {
+  background-color: #1b1b1b !important;
+  color: #f1f1f1 !important;
+  border: 1px solid #333 !important;
+}
+
+
+
+/* Main feed cards */
+html.dark-mode .feed-shared-update-v2,
+html.dark-mode .artdeco-card,
+html.dark-mode .comments-comment-box,
+html.dark-mode .scaffold-finite-scroll__content {
+  background-color: #181818 !important;
+}
+
+/* Dropdowns, hover cards, modals */
+html.dark-mode [role="dialog"],
+html.dark-mode [role="menu"],
+html.dark-mode .artdeco-dropdown__content,
+html.dark-mode .artdeco-hoverable-content,
+html.dark-mode .msg-overlay-list-bubble,
+html.dark-mode .msg-overlay-conversation-bubble {
+  background-color: #1e1e1e !important;
+  border: 1px solid #333 !important;
+}
+
+/* Reaction popups */
+html.dark-mode .reactions-menu,
+html.dark-mode .reactions-modal {
+  background-color: #1e1e1e !important;
+}
+
+ /* SCROLLBARS (OPTIONAL POLISH) */
+
+html.dark-mode ::-webkit-scrollbar {
+  width: 10px;
+}
+
+html.dark-mode ::-webkit-scrollbar-track {
+  background: #121212;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+html.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Headers, navbars, toolbars */
+html.dark-mode header,
+html.dark-mode nav,
+html.dark-mode [role="navigation"],
+html.dark-mode [role="banner"],
+html.dark-mode .top-bar,
+html.dark-mode .navbar {
+  background-color: #121212 !important;
+  color: #e6e6e6 !important;
+}
+
+/* Card-like containers */
+html.dark-mode [class*="card"],
+html.dark-mode [class*="container"],
+html.dark-mode [class*="panel"],
+html.dark-mode [class*="box"] {
+  background-color: #181818 !important;
+}
